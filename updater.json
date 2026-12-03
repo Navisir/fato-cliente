@@ -1,6 +1,6 @@
 {
- "version": 1307,
- "url": "https://raw.githubusercontent.com/Navisir/fato-cliente/v1307",
+ "version": 1400,
+ "url": "https://raw.githubusercontent.com/Navisir/fato-cliente/v1400",
  "files": {
   "/data/cursors/attackcursor.png": "dc8be21",
   "/data/cursors/containercursor.png": "24f9e093",
@@ -2565,10 +2565,10 @@
   "/data/styles/global_alias_test.otui": "be97a0f6",
   "/data/styles/html.css": "b6a433b1",
   "/data/things/.gitignore": "cc92765d",
-  "/data/things/860/Tibia.dat": "ee362ffd",
-  "/data/things/860/Tibia.spr": "9e004aeb",
+  "/data/things/860/Tibia.dat": "d1db5bdf",
+  "/data/things/860/Tibia.spr": "615054f7",
   "/data/things/README.md": "2c9754f",
-  "/init.lua": "4a034536",
+  "/init.lua": "31b1267",
   "/mods/.gitignore": "93c3ca10",
   "/mods/README.txt": "d67c0422",
   "/mods/client_mods/mods.otmod": "3a0f5a4c",
@@ -2791,14 +2791,14 @@
   "/modules/game_analyser/analyser.otmod": "fb564088",
   "/modules/game_analyser/analyser.otui": "587ac31d",
   "/modules/game_analyser/classes/BossCooldown.lua": "31651ae0",
-  "/modules/game_analyser/classes/Controller.lua": "8a2af310",
+  "/modules/game_analyser/classes/Controller.lua": "fd6d8431",
   "/modules/game_analyser/classes/DropTrackerAnalyser.lua": "3ad75b6c",
-  "/modules/game_analyser/classes/HuntingAnalyser.lua": "2a89c650",
+  "/modules/game_analyser/classes/HuntingAnalyser.lua": "d30d27be",
   "/modules/game_analyser/classes/ImpactAnalyser.lua": "e6b1350e",
   "/modules/game_analyser/classes/InputAnalyser.lua": "9eb8ac05",
   "/modules/game_analyser/classes/LootAnalyser.lua": "406164d7",
   "/modules/game_analyser/classes/PartyHuntAnalyser.lua": "63f9328c",
-  "/modules/game_analyser/classes/SupplyAnalyser.lua": "95737221",
+  "/modules/game_analyser/classes/SupplyAnalyser.lua": "42623037",
   "/modules/game_analyser/classes/XPAanalyser.lua": "4057c599",
   "/modules/game_analyser/styles/boss.otui": "f2684221",
   "/modules/game_analyser/styles/dpshpsTarget.otui": "fdbc8b6b",
@@ -3093,7 +3093,7 @@
   "/modules/game_cyclopedia/tab/map/map.lua": "d4ab6a09",
   "/modules/game_cyclopedia/tab/map/map.otui": "5290bf37",
   "/modules/game_cyclopedia/utils.lua": "1a4bf7d3",
-  "/modules/game_features/features.lua": "38be616d",
+  "/modules/game_features/features.lua": "2e47704b",
   "/modules/game_features/features.otmod": "70f49c9d",
   "/modules/game_forge/game_forge.css": "b48c9e5e",
   "/modules/game_forge/game_forge.html": "5d56ac9a",
@@ -3472,9 +3472,9 @@
   "/modules/game_shaders/shaders/vertex/text_golden_shadow_solid_vertex.frag": "a55be22f",
   "/modules/game_shaders/text_styles_example.otui": "1db9b0db",
   "/modules/game_shop/changename.otui": "e5680ecd",
-  "/modules/game_shop/game_shop.lua": "fcb5554c",
+  "/modules/game_shop/game_shop.lua": "8d5a57b7",
   "/modules/game_shop/game_shop.otmod": "30c128d3",
-  "/modules/game_shop/game_shop.otui": "cfb7403f",
+  "/modules/game_shop/game_shop.otui": "9810bb23",
   "/modules/game_shop/gift.otui": "f4dbf9b5",
   "/modules/game_shop/giftcoins.otui": "825a0624",
   "/modules/game_shop/images/180_days.png": "9597634c",
@@ -3707,7 +3707,7 @@
   "/modules/modulelib/watchlist.lua": "5e5ad067",
   "/modules/startup/startup.lua": "5e03605a",
   "/modules/startup/startup.otmod": "81cd26d9",
-  "/modules/updater/updater.lua": "642a1e66",
+  "/modules/updater/updater.lua": "2c6808e",
   "/modules/updater/updater.otmod": "384b1168",
   "/modules/updater/updater.otui": "e822dd8c"
  },
@@ -3715,27 +3715,27 @@
  "binaries": {
   "WIN32-WGL": {
    "file": "/Fato.exe",
-   "checksum": "f43d0e42"
+   "checksum": "77139a4c"
   },
   "WIN32-EGL": {
    "file": "/Fato.exe",
-   "checksum": "f43d0e42"
+   "checksum": "77139a4c"
   },
   "WIN32-WGL-GCC": {
    "file": "/Fato.exe",
-   "checksum": "f43d0e42"
+   "checksum": "77139a4c"
   },
   "WIN32-EGL-GCC": {
    "file": "/Fato.exe",
-   "checksum": "f43d0e42"
+   "checksum": "77139a4c"
   },
   "X11-GLX": {
    "file": "/Fato-linux",
-   "checksum": "169f6e1f"
+   "checksum": "a2d904db"
   },
   "X11-EGL": {
    "file": "/Fato-linux",
-   "checksum": "169f6e1f"
+   "checksum": "a2d904db"
   }
  }
 }
