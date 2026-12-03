@@ -1,6 +1,6 @@
 {
- "version": 1400,
- "url": "https://raw.githubusercontent.com/Navisir/fato-cliente/v1400",
+ "version": 1401,
+ "url": "https://raw.githubusercontent.com/Navisir/fato-cliente/v1401",
  "files": {
   "/data/cursors/attackcursor.png": "dc8be21",
   "/data/cursors/containercursor.png": "24f9e093",
@@ -2568,10 +2568,10 @@
   "/data/things/860/Tibia.dat": "d1db5bdf",
   "/data/things/860/Tibia.spr": "615054f7",
   "/data/things/README.md": "2c9754f",
-  "/init.lua": "31b1267",
+  "/init.lua": "712db3c",
   "/mods/.gitignore": "93c3ca10",
   "/mods/README.txt": "d67c0422",
-  "/mods/client_mods/mods.otmod": "3a0f5a4c",
+  "/mods/client_mods/mods.otmod": "6ba42072",
   "/mods/client_profiles/profiles.lua": "ca8ad30a",
   "/mods/client_profiles/profiles.otmod": "f2592325",
   "/mods/client_textedit/textedit.lua": "d872e40a",
@@ -2614,6 +2614,9 @@
   "/mods/game_fatodepot/images/stash.png": "ed72a2ad",
   "/mods/game_fatofood/fatofood.lua": "a24ba126",
   "/mods/game_fatofood/fatofood.otmod": "9ad427b0",
+  "/mods/game_fatolootvalue/fatolootvalue.lua": "7c77aed6",
+  "/mods/game_fatolootvalue/fatolootvalue.otmod": "69a213f9",
+  "/mods/game_fatolootvalue/fatolootvalue.otui": "10471093",
   "/mods/game_fatomarkers/fatomarkers.lua": "1cad522a",
   "/mods/game_fatomarkers/fatomarkers.otmod": "ea53d8ac",
   "/mods/game_fatoquickloot/fatoquickloot.lua": "c002c53c",
@@ -3715,19 +3718,19 @@
  "binaries": {
   "WIN32-WGL": {
    "file": "/Fato.exe",
-   "checksum": "77139a4c"
+   "checksum": "da61ad82"
   },
   "WIN32-EGL": {
    "file": "/Fato.exe",
-   "checksum": "77139a4c"
+   "checksum": "da61ad82"
   },
   "WIN32-WGL-GCC": {
    "file": "/Fato.exe",
-   "checksum": "77139a4c"
+   "checksum": "da61ad82"
   },
   "WIN32-EGL-GCC": {
    "file": "/Fato.exe",
-   "checksum": "77139a4c"
+   "checksum": "da61ad82"
   },
   "X11-GLX": {
    "file": "/Fato-linux",
